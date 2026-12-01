@@ -1,0 +1,5 @@
+"shift","expected_logs","complete_logs","incomplete_logs","missing_logs","needs_review","completion_pct"
+"All shifts",1338,1167,88,83,0,87.22
+"Morning",446,391,30,25,0,87.67
+"Afternoon",446,379,34,33,0,84.98
+"Night",446,397,24,25,0,89.01

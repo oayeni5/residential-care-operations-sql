@@ -1,0 +1,27 @@
+appointment_id,client_id,appointment_date,appointment_type,appointment_status,followup_required,followup_due_date,followup_completed_date
+A0001,C001,2025-01-01,Dental,Completed,No,,
+A0002,C001,2025-01-20,Specialist,Completed,No,,
+A0003,C001,2025-02-08,Primary Care,Cancelled,No,,
+A0004,C001,2025-02-27,Primary Care,Completed,No,,
+A0005,C001,2025-03-18,Dental,Completed,Yes,2025-03-28,2025-03-20
+A0006,C001,2025-04-06,Lab,Completed,Yes,2025-04-16,
+A0007,C001,2025-04-25,Lab,complete,Yes,2025-05-05,
+A0008,C001,2025-05-14,Specialist,Completed,Yes,2025-05-24,2025-05-18
+A0009,C001,2025-06-02,Lab,Cancelled,No,,
+A0010,C001,2025-06-21,Lab,Completed,No,,
+A0011,C002,2025-01-18,Specialist,Completed,No,2025-02-30,
+A0012,C002,2025-02-06,Lab,Completed,No,,
+A0013,C002,2025-02-25,Dental,Completed,No,,
+A0014,C002,2025-03-16,Specialist,Completed,Yes,2025-03-26,2025-03-21
+A0015,C002,2025-04-04,Specialist,Cancelled,No,,
+A0016,C002,2025-04-23,Specialist,Completed,Yes,2025-05-03,2025-04-27
+A0017,C002,2025-05-12,Lab,Completed,Yes,2025-05-22,2025-05-30
+A0018,C003,2025-02-09,Specialist,Completed,No,,
+A0019,C003,2025-02-28,Primary Care,Completed,Yes,2025-03-10,2025-03-02
+A0020,C003,2025-03-19,Primary Care,Completed,Yes,2025-03-29,2025-03-25
+A0021,C003,2025-04-07,Dental,Completed,No,,
+A0022,C003,2025-04-26,Specialist,Completed,No,,
+A0023,C003,2025-05-15,Dental,Completed,No,,
+A0024,C003,2025-06-03,Primary Care,No Show,No,,
+A0025,C003,2025-06-22,Specialist,Completed,No,,
+A0004,C001,2025-02-27,Primary Care,Completed,No,,

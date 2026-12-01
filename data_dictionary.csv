@@ -1,0 +1,27 @@
+table,field,type,definition
+clients,client_id,TEXT,Unique fictional identifier
+clients,admission_date,DATE,First active date
+clients,discharge_date,DATE,Last active date inclusive; blank means active
+clients,status,TEXT,Active or Discharged
+daily_logs,log_id,TEXT,Unique shift-log ID
+daily_logs,client_id,TEXT,Links to clients
+daily_logs,log_date,TEXT,YYYY-MM-DD
+daily_logs,shift,TEXT,Morning/Afternoon/Night
+daily_logs,documentation_status,TEXT,Complete/Incomplete
+daily_logs,staff_id,TEXT,Fictional staff label
+daily_logs,note,TEXT,Simulated narrative
+incidents,incident_id,TEXT,Unique incident ID
+incidents,client_id,TEXT,Links to clients
+incidents,incident_date,TEXT,YYYY-MM-DD
+incidents,shift,TEXT,Shift
+incidents,category,TEXT,Behavioral/Fall/Medication/Elopement Attempt/Other
+incidents,severity,TEXT,Low/Moderate/High
+incidents,response,TEXT,Simulated response
+appointments,appointment_id,TEXT,Unique appointment ID
+appointments,client_id,TEXT,Links to clients
+appointments,appointment_date,TEXT,YYYY-MM-DD
+appointments,appointment_type,TEXT,Visit category
+appointments,appointment_status,TEXT,Completed/Cancelled/No Show
+appointments,followup_required,TEXT,Yes/No
+appointments,followup_due_date,TEXT,YYYY-MM-DD if required
+appointments,followup_completed_date,TEXT,YYYY-MM-DD or blank

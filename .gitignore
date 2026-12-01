@@ -1,0 +1,10 @@
+.DS_Store
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+~$*.xlsx
+/analysis.R
+/analysis.sql
+/metrics.json
+/residential_care.xlsx

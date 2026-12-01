@@ -1,0 +1,4 @@
+client_id,admission_date,discharge_date,status
+C001,2024-12-12,,Active
+C002,2025-01-18,2025-05-20,Discharged
+C003,2025-02-09,,Active

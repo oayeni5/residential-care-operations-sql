@@ -1,0 +1,32 @@
+incident_id,client_id,incident_date,shift,category,severity,response
+I0001,C001,2025-01-24,Morning,Medication,Low,Staff responded and documented
+I0002,C001,2025-01-29,Morning,Behavioral,Low,Staff responded and documented
+I0003,C001,2025-02-03,Night,Fall,Moderate,Staff responded and documented
+I0004,C001,2025-03-25,Night,Medication,Low,Staff responded and documented
+I0005,C001,2025-03-25,Night,Elopement Attempt,Moderate,Staff responded and documented
+I0006,C001,2025-04-14,Night,Elopement Attempt,Moderate,Staff responded and documented
+I0007,C001,2025-04-23,Afternoon,Other,Low,Staff responded and documented
+I0008,C001,2025-06-02,Morning,Other,Low,Staff responded and documented
+I0009,C001,2025-06-08,Night,Behavioral,Low,Staff responded and documented
+I0010,C002,2025-01-20,Night,Medication,Low,Staff responded and documented
+I0011,C002,2025-02-08,Night,Behavioral,Moderate,Staff responded and documented
+I0012,C002,2025-02-19,Night,Behavioral,Moderate,Staff responded and documented
+I0013,C002,2025-03-24,Night,Other,Moderate,Staff responded and documented
+I0015,C002,2025-03-30,Afternoon,Behavioral,Moderate,Staff responded and documented
+I0016,C002,2025-04-01,Morning,Elopement Attempt,Low,Staff responded and documented
+I0017,C002,2025-04-15,Morning,Behavioral,High,Staff responded and documented
+I0018,C002,2025-04-20,Afternoon,Behavioral,Low,Staff responded and documented
+I0019,C002,2025-05-02,Afternoon,Fall,Moderate,Staff responded and documented
+I0020,C003,2025-02-21,Afternoon,Behavioral,Low,Staff responded and documented
+I0021,C003,2025-03-01,Night,Behavioral,Low,Staff responded and documented
+I0022,C003,2025-03-19,Night,Behavioral,Low,Staff responded and documented
+I0023,C003,2025-03-25,Night,Elopement Attempt,Moderate,Staff responded and documented
+I0024,C003,2025-03-25,Night,Behavioral,Low,Staff responded and documented
+I0025,C003,2025-03-29,Morning,Behavioral,Moderate,Staff responded and documented
+I0026,C003,2025-04-03,Afternoon,Elopement Attempt,Low,Staff responded and documented
+I0027,C003,2025-05-09,Afternoon,Elopement Attempt,Low,Staff responded and documented
+I0028,C003,2025-05-16,Morning,Other,Moderate,Staff responded and documented
+I0029,C003,2025-05-18,Night,Behavioral,Low,Staff responded and documented
+I0030,C003,2025-06-10,Afternoon,Behavioral,Low,Staff responded and documented
+I0031,C003,2025-06-13,Morning,Fall,Low,Staff responded and documented
+I0032,C003,2025-06-21,Afternoon,Behavioral,Low,Staff responded and documented
